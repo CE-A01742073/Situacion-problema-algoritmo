@@ -1,0 +1,4 @@
+# Caso limite: la carga llena exactamente peso y volumen. Esperado: 4 unidades, $2800
+Prueba,100,1000
+producto,peso,volumen,ganancia,disponibles
+Caja justa,25,250,700,10

@@ -1,0 +1,7 @@
+# Generado con la frase: pedido de mayo
+Prueba 50kg 177L
+Caja_aceite_2T 11kg 19L $710 4u
+Impulsor_bomba_agua 1kg 1L $280 4u
+Caja_control_remoto 4kg 12L $1780 1u
+Asiento_plegable 5kg 61L $720 5u
+Motor_electrico_arrastre 13kg 69L $3620 1u

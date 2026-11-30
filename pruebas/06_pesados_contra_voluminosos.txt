@@ -1,0 +1,4 @@
+# Los dos limites a la vez. Esperado: 9 y 9, $18000 con 990 kg y 4950 L
+Prueba 1000kg 5000L
+Pesado 100kg 50L $1000 12u
+Voluminoso 10kg 500L $1000 12u

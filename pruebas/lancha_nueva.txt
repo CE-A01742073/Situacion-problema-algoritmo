@@ -1,0 +1,6 @@
+# Generado con la frase: lancha nueva
+Prueba 50kg 100L
+Remo_aluminio_par 3kg 32L $460 5u
+Pintura_antifouling_4L 6kg 4L $980 1u
+Caja_anodos_zinc 8kg 3L $820 5u
+Radio_VHF_portatil 1kg 3L $1950 2u

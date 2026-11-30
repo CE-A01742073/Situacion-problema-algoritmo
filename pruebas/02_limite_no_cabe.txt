@@ -1,0 +1,4 @@
+# Caso limite: el primer producto no cabe ni una vez. Esperado: 2 Normal, $2000
+Prueba 100kg 1000L
+Gigante 500kg 200L $99999 5u
+Normal 40kg 300L $1000 5u

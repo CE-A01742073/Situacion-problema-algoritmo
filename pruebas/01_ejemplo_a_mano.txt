@@ -1,0 +1,5 @@
+# Ejemplo resuelto a mano en la ficha. Esperado: 2 Motor_40HP y 2 Motor_115HP, $52000
+Prueba 600kg 3000L
+Motor_40HP 100kg 500L $8000 3u
+Motor_115HP 200kg 900L $18000 2u
+Caja_Helices 60kg 200L $5000 4u

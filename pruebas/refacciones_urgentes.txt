@@ -1,0 +1,8 @@
+# Generado con la frase: refacciones urgentes
+Prueba 50kg 112L
+Kit_mantenimiento_motor 2kg 7L $560 3u
+Ancla_galvanizada_5kg 4kg 6L $350 0u
+Esqui_acuatico_par 5kg 77L $1310 5u
+Caja_aceite_2T 13kg 13L $580 3u
+Cargador_baterias 3kg 9L $780 0u
+Rollo_cable_marino 12kg 12L $590 2u

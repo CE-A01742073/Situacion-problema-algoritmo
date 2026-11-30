@@ -1,0 +1,4 @@
+# Generado con la frase: tienda nautica
+Prueba 50kg 107L
+Tanque_combustible_24L 5kg 42L $480 4u
+Panel_solar_100W 8kg 54L $1550 4u

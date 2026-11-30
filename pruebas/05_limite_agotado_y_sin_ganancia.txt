@@ -1,0 +1,4 @@
+# Caso limite: un producto agotado y otro sin ganancia. Esperado: $0 sin cargar nada
+Prueba 100kg 1000L
+Agotado 10kg 10L $5000 0u
+Sin_ganancia 10kg 10L $0 5u

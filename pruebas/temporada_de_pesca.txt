@@ -1,0 +1,6 @@
+# Generado con la frase: temporada de pesca
+Prueba 50kg 391L
+Ancla_galvanizada_5kg 5kg 8L $420 3u
+Pintura_antifouling_4L 6kg 5L $1250 0u
+Helice_aluminio 2kg 17L $550 2u
+Motor_90HP 139kg 874L $26330 1u

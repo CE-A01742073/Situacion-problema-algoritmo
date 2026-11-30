@@ -1,0 +1,7 @@
+# Generado con la frase: inventario chico
+Prueba 113kg 1515L
+Caja_chalecos_adulto 12kg 295L $2890 5u
+Motor_40HP 87kg 513L $13370 2u
+Caja_chalecos_infantil 10kg 153L $2280 2u
+Cornamusa_acero 1kg 1L $180 3u
+Escalera_bano 4kg 52L $950 2u

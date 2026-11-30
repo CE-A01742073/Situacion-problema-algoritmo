@@ -1,0 +1,4 @@
+# Caso limite: dos productos identicos. Esperado: $2000 con 3 cargas empatadas
+Prueba 100kg 1000L
+Bateria_A 50kg 100L $1000 2u
+Bateria_B 50kg 100L $1000 2u
